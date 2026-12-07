@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 110 390 330" role="img" aria-label="Buznera logo">
+<g fill="none" stroke="#1d1517" stroke-width="26" stroke-linejoin="miter" stroke-miterlimit="10">
+<path d="M182 232 L230 140 L285 225 L340 150 L392 238"/>
+<path d="M192 325 L232 420 L285 342 L350 420 L392 322"/>
+<path d="M182 236 L388 278 L192 322"/>
+<path d="M52 212 Q58 238 92 246" stroke-width="10" stroke-linecap="round"/>
+<path d="M50 345 Q60 322 92 312" stroke-width="10" stroke-linecap="round"/>
+</g>
+<circle cx="144" cy="282" r="42" fill="#F6C026" stroke="#1d1517" stroke-width="14"/>
+</svg>
